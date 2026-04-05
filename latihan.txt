@@ -1,0 +1,8 @@
+
+Baris 1 - latihan membuat Github - dari branch coba - 2
+
+Baris 2 - Menambahkan Baris Baris
+
+Baris 3 - Menambahkan Baris Baris Baris
+
+Baris 4 - Menambah baris baru pada brach latihan
