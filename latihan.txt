@@ -6,3 +6,5 @@ Baris 2 - Menambahkan Baris Baris
 Baris 3 - Menambahkan Baris Baris Baris
 
 Baris 4 - Menambah baris baru pada brach latihan
+
+Nambah baris dari git bash
